@@ -6,7 +6,7 @@
 
 ## 🖐️ About Me
 - My name is **Anshika Rawat** <img src="https://i.pinimg.com/originals/9e/25/a1/9e25a15f2aae61fb18f7782b65b6baf7.gif" width="120" align="right"/>
-- Currently a **Computer Science Engineering (Final Year)** student
+- Currently a **Computer Science Engineering Graduate** 
 - Primary focus: **Problem Solving, Full-Stack Development & Core CS**
 - Strong interest in **DSA, system fundamentals, and scalable applications**
 - Currently improving DSA consistency and real-world project depth
